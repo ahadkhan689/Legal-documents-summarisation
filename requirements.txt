@@ -1,0 +1,6 @@
+transformers
+datasets
+torch
+nltk
+rouge-score
+sentencepiece
